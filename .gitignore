@@ -1,0 +1,7 @@
+node_modules/
+chrome-profile/
+railway-chrome-profile/
+railway-page.html
+config.js
+.env
+*.log
